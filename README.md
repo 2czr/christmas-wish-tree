@@ -36,3 +36,7 @@ npm start
 线上版启用相册管理后，访客可以拆礼盒查看照片。完整相册开放前，个人相册只显示这台浏览器已拆到的照片。请仅上传愿意与其他访客分享的内容。本地版默认关闭相册管理。
 
 手势操作、局域网分享和 Docker 部署详见[使用说明](使用说明.md)。
+
+## 开源许可
+
+本项目的原创代码采用 [ISC 许可证](LICENSE)。第三方代码、模型和字体沿用各自的许可。仓库附有 [Three.js](Three-License.txt)、[MediaPipe Tasks Vision 运行库](MediaPipe-License.txt)、[jpeg-js](JPEG-License.txt)、[二维码生成库](QR-License.txt) 和 [Great Vibes 字体](Font-License.txt) 的许可文本。
